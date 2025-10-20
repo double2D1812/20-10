@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="vi">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chúc Mừng Ngày Phụ Nữ Việt Nam 20/10</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Nunito:wght@300;400;600;700&display=swap');
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #fce7f3 0%, #f3e8ff 50%, #fdf2f8 100%);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        .floating-delayed {
+            animation: floating 3s ease-in-out infinite;
+            animation-delay: 1.5s;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        .fade-in-delayed {
+            animation: fadeIn 1s ease-in;
+            animation-delay: 0.5s;
+            animation-fill-mode: both;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .wish-card {
+            transition: all 0.3s ease;
+        }
+        
+        .wish-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(236, 72, 153, 0.15);
+        }
+        
+        .heart-pulse {
+            animation: heartPulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes heartPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        .sparkle {
+            animation: sparkle 2s linear infinite;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1) rotate(0deg); }
+            50% { opacity: 0.7; transform: scale(1.2) rotate(180deg); }
+        }
+        
+
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="gradient-bg min-h-full">
+  <div class="container mx-auto px-4 py-8 max-w-4xl"><!-- Header với hoa và tiêu đề -->
+   <header class="text-center mb-12 fade-in">
+    <div class="relative"><!-- Hoa trang trí -->
+     <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 floating">
+      <svg width="60" height="60" viewbox="0 0 100 100" class="text-pink-400"><g fill="currentColor" opacity="0.8">
+        <circle cx="50" cy="30" r="15" />
+        <circle cx="30" cy="50" r="15" />
+        <circle cx="70" cy="50" r="15" />
+        <circle cx="40" cy="70" r="15" />
+        <circle cx="60" cy="70" r="15" />
+        <circle cx="50" cy="50" r="8" fill="#fbbf24" />
+       </g>
+      </svg>
+     </div>
+     <h1 id="main-title" class="text-4xl md:text-6xl font-bold text-pink-600 mb-4 font-dancing-script">Chúc Mừng Ngày Phụ Nữ Việt Nam 20/10</h1>
+     <p id="subtitle" class="text-xl md:text-2xl text-purple-600 font-nunito font-light">Gửi đến người con gái tuyệt vời nhất ✨</p>
+    </div>
+   </header><!-- Dành riêng cho Trần Thùy Dương -->
+   <section class="bg-white/70 backdrop-blur-sm rounded-3xl p-8 mb-12 shadow-lg fade-in-delayed">
+    <div class="flex items-center justify-center mb-6">
+     <div class="floating-delayed">
+      <svg width="40" height="40" viewbox="0 0 100 100" class="text-pink-500 sparkle"><path fill="currentColor" d="M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z" />
+      </svg>
+     </div>
+     <h2 class="text-2xl md:text-3xl font-bold text-pink-600 mx-4 font-nunito">Trần Thùy Dương</h2>
+     <div class="floating-delayed">
+      <svg width="40" height="40" viewbox="0 0 100 100" class="text-pink-500 sparkle"><path fill="currentColor" d="M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z" />
+      </svg>
+     </div>
+    </div>
+    <p class="text-gray-700 text-center text-lg leading-relaxed font-nunito">Một người con gái tuyệt vời, xinh đẹp và đầy tài năng. Em là nguồn cảm hứng và niềm tự hào của những người yêu thương em. Chúc em một ngày 20/10 thật ý nghĩa và hạnh phúc!</p>
+   </section><!-- Lời chúc -->
+   <section class="mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-center text-pink-600 mb-10 font-dancing-script">Những Lời Chúc Ý Nghĩa 💝</h2>
+    <div class="grid md:grid-cols-2 gap-6"><!-- Lời chúc 1 -->
+     <div class="wish-card bg-gradient-to-br from-pink-50 to-purple-50 rounded-2xl p-6 shadow-lg">
+      <div class="flex items-center mb-4">
+       <div class="text-3xl mr-3 heart-pulse">
+        🌸
+       </div>
+       <div class="h-1 flex-1 bg-gradient-to-r from-pink-300 to-purple-300 rounded"></div>
+      </div>
+      <p id="wish-1" class="text-gray-700 text-lg font-nunito leading-relaxed">Chúc em luôn thành công trong học tập và công việc, mọi ước mơ đều trở thành hiện thực</p>
+     </div><!-- Lời chúc 2 -->
+     <div class="wish-card bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-6 shadow-lg">
+      <div class="flex items-center mb-4">
+       <div class="text-3xl mr-3 heart-pulse">
+        💖
+       </div>
+       <div class="h-1 flex-1 bg-gradient-to-r from-purple-300 to-pink-300 rounded"></div>
+      </div>
+      <p id="wish-2" class="text-gray-700 text-lg font-nunito leading-relaxed">Chúc em luôn khỏe mạnh và hạnh phúc, nụ cười luôn tỏa sáng trên môi</p>
+     </div><!-- Lời chúc 3 -->
+     <div class="wish-card bg-gradient-to-br from-pink-50 to-purple-50 rounded-2xl p-6 shadow-lg">
+      <div class="flex items-center mb-4">
+       <div class="text-3xl mr-3 heart-pulse">
+        🍀
+       </div>
+       <div class="h-1 flex-1 bg-gradient-to-r from-pink-300 to-purple-300 rounded"></div>
+      </div>
+      <p id="wish-3" class="text-gray-700 text-lg font-nunito leading-relaxed">Chúc em luôn may mắn và thành đạt trong mọi lĩnh vực, gặp nhiều điều tốt lành</p>
+     </div><!-- Lời chúc 4 -->
+     <div class="wish-card bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-6 shadow-lg">
+      <div class="flex items-center mb-4">
+       <div class="text-3xl mr-3 heart-pulse">
+        🌺
+       </div>
+       <div class="h-1 flex-1 bg-gradient-to-r from-purple-300 to-pink-300 rounded"></div>
+      </div>
+      <p id="wish-4" class="text-gray-700 text-lg font-nunito leading-relaxed">Chúc em luôn xinh đẹp và rạng rỡ như những bông hoa tươi thắm</p>
+     </div>
+    </div>
+   </section><!-- Lời kết -->
+   <section class="text-center mb-12">
+    <div class="bg-gradient-to-r from-pink-100 to-purple-100 rounded-3xl p-8 shadow-lg">
+     <div class="text-6xl mb-4 heart-pulse">
+      💕
+     </div>
+     <p id="closing-message" class="text-2xl md:text-3xl font-bold text-pink-600 font-dancing-script">Yêu em nhiều! ❤️</p>
+    </div>
+   </section><!-- Hoa trang trí cuối trang -->
+   <div class="flex justify-center mt-12 space-x-4">
+    <div class="floating text-pink-400 text-4xl">
+     🌸
+    </div>
+    <div class="floating-delayed text-purple-400 text-4xl">
+     🌺
+    </div>
+    <div class="floating text-pink-400 text-4xl">
+     🌸
+    </div>
+   </div>
+  </div>
+  <script>
+        // Cấu hình mặc định
+        const defaultConfig = {
+            main_title: "Chúc Mừng Ngày Phụ Nữ Việt Nam 20/10",
+            subtitle: "Gửi đến người con gái tuyệt vời nhất ✨",
+            wish_1: "Chúc em luôn thành công trong học tập và công việc, mọi ước mơ đều trở thành hiện thực",
+            wish_2: "Chúc em luôn khỏe mạnh và hạnh phúc, nụ cười luôn tỏa sáng trên môi",
+            wish_3: "Chúc em luôn may mắn và thành đạt trong mọi lĩnh vực, gặp nhiều điều tốt lành",
+            wish_4: "Chúc em luôn xinh đẹp và rạng rỡ như những bông hoa tươi thắm",
+            closing_message: "Yêu em nhiều! ❤️",
+            primary_color: "#ec4899",
+            secondary_color: "#a855f7",
+            font_family: "Nunito",
+            font_size: 16
+        };
+
+        // Hàm render để cập nhật UI
+        async function render(config) {
+            const elements = [
+                'main_title', 'subtitle', 'wish_1', 'wish_2', 
+                'wish_3', 'wish_4', 'closing_message'
+            ];
+            
+            elements.forEach(elementId => {
+                const element = document.getElementById(elementId);
+                if (element) {
+                    element.textContent = config[elementId] || defaultConfig[elementId];
+                }
+            });
+
+            // Áp dụng font size
+            const baseSize = config.font_size || defaultConfig.font_size;
+            document.documentElement.style.setProperty('--base-font-size', `${baseSize}px`);
+            
+            // Áp dụng font family
+            const fontFamily = config.font_family || defaultConfig.font_family;
+            document.body.style.fontFamily = `${fontFamily}, 'Nunito', sans-serif`;
+        }
+
+        // Hàm mapToCapabilities
+        function mapToCapabilities(config) {
+            return {
+                recolorables: [
+                    {
+                        get: () => config.primary_color || defaultConfig.primary_color,
+                        set: (value) => {
+                            config.primary_color = value;
+                            if (window.elementSdk) {
+                                window.elementSdk.setConfig({ primary_color: value });
+                            }
+                        }
+                    },
+                    {
+                        get: () => config.secondary_color || defaultConfig.secondary_color,
+                        set: (value) => {
+                            config.secondary_color = value;
+                            if (window.elementSdk) {
+                                window.elementSdk.setConfig({ secondary_color: value });
+                            }
+                        }
+                    }
+                ],
+                borderables: [],
+                fontEditable: {
+                    get: () => config.font_family || defaultConfig.font_family,
+                    set: (value) => {
+                        config.font_family = value;
+                        if (window.elementSdk) {
+                            window.elementSdk.setConfig({ font_family: value });
+                        }
+                    }
+                },
+                fontSizeable: {
+                    get: () => config.font_size || defaultConfig.font_size,
+                    set: (value) => {
+                        config.font_size = value;
+                        if (window.elementSdk) {
+                            window.elementSdk.setConfig({ font_size: value });
+                        }
+                    }
+                }
+            };
+        }
+
+        // Hàm mapToEditPanelValues
+        function mapToEditPanelValues(config) {
+            return new Map([
+                ["main_title", config.main_title || defaultConfig.main_title],
+                ["subtitle", config.subtitle || defaultConfig.subtitle],
+                ["wish_1", config.wish_1 || defaultConfig.wish_1],
+                ["wish_2", config.wish_2 || defaultConfig.wish_2],
+                ["wish_3", config.wish_3 || defaultConfig.wish_3],
+                ["wish_4", config.wish_4 || defaultConfig.wish_4],
+                ["closing_message", config.closing_message || defaultConfig.closing_message]
+            ]);
+        }
+
+        // Khởi tạo Element SDK
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                render,
+                mapToCapabilities,
+                mapToEditPanelValues
+            });
+        }
+
+
+
+        // Khởi tạo trang
+        document.addEventListener('DOMContentLoaded', () => {
+            render(defaultConfig);
+        });
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99179f9390d75e3b',t:'MTc2MDk1Mzk1Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
